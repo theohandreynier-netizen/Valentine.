@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Une question importante 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffe6ee;
+      text-align: center;
+      padding: 50px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+    .no {
+      background: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="question">
+    <h2>💘 Veux-tu être ma Valentine ? 💘</h2>
+    <button class="yes" onclick="showDate()">Oui 💖</button>
+    <button class="no" onclick="alert('Mauvaise réponse 😌')">Non</button>
+  </div>
+
+  <div class="card" id="date" style="display:none;">
+    <h2>✨ Notre rendez-vous ✨</h2>
+    <p>📅 14 février à 20h</p>
+    <p>📍 Restaurant surprise</p>
+    <p>👗 Tenue : élégante (mais surtout toi)</p>
+    <p>💋 Je m’occupe du reste…</p>
+  </div>
+
+  <script>
+    function showDate() {
+      document.getElementById("question").style.display = "none";
+      document.getElementById("date").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
